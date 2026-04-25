@@ -1,0 +1,28 @@
+{
+  "slug": "google-ads-playbook",
+  "title": "The 2026 Google Ads Playbook",
+  "fileLabel": "2026 Google Ads Playbook",
+  "hook": "A tactical Google Ads operating manual built for SaaS, professional services, and local businesses running budgets between $500 and $5,000 a month. Search vs Performance Max vs Local Services Ads decision tree by vertical and budget. The Google Verified migration after October 2025. Smart Bidding decision tree by conversion volume. The negative keyword starter list that saves the average small advertiser 38 percent of wasted spend. Compliance snippets for healthcare, legal, and finance. Day 1, Day 7, Day 30 checklists. Worked CAC math by AOV.",
+  "benefits": [
+    "Channel decision tree: when to run Search, when to run Performance Max, when to skip Display, and the LSA eligibility map for trades, dentists, lawyers, financial advisors, and home services.",
+    "Account architecture by budget: exact campaign and ad-group splits for $500, $1K, $3K, and $5K monthly across SaaS demos, lead-gen services, and multi-location local.",
+    "The keyword build sheet: high-intent commercial seed lists for each vertical, with negative-keyword starter packs that block junk traffic from day one.",
+    "Performance Max asset-group recipe: the 15-headline, 15-description, 15-image, 5-video minimum, plus audience-signal stacking and brand-exclusion rules.",
+    "Smart Bidding decision tree by weekly conversion volume. When Manual CPC still wins, when tCPA is safe, when tROAS pays back. The 50/30 rule with worked examples.",
+    "LSA tactical guide: GBP completion, response time under 5 minutes, dispute window, review velocity. Plus how to reverse-engineer LSA rank when your account stalls.",
+    "Compliance snippets: HIPAA-safe Google Ads stack with server-side GTM, state bar copy fitness, and the Google Verified migration after the October 2025 badge change.",
+    "Funnel math worked through: CAC budget by AOV and margin, breakeven CPL by close rate, payback period for SaaS, LTV math for service businesses. Plus the 10 most common 2026 failures and the fix for each."
+  ],
+  "squeezeBullets": [
+    "Channel decision tree: when to run Search, when to run Performance Max, when to skip Display, LSA eligibility map",
+    "Account architecture by budget: exact campaign and ad-group splits for $500, $1K, $3K, and $5K monthly",
+    "Smart Bidding decision tree by weekly conversion volume. When Manual CPC wins, when tCPA is safe, when tROAS pays back"
+  ],
+  "description": "Google rewrote the Ads stack in the last twelve months. AI Max replaced Dynamic Search Ads. Performance Max finally got the Channel Performance Timeline operators have been demanding for two years and showed how Search, YouTube, Display, Discover, Gmail, and Maps each contribute to results over time. Negative keyword capacity expanded to 10,000 per campaign. Demand Gen replaced Discovery Ads completely. Smart Bidding hit cross-industry data showing tROAS users land 38 percent higher ROAS than manual CPC and tCPA users land 24 percent lower CPA, after a 6-week learning period. Local Services Ads got a full overhaul: the Google Guaranteed and Google Screened badges retired on October 20, 2025, replaced with the unified Google Verified blue checkmark, and reviews moved entirely to Google Business Profile. Call-only ads are sunsetting through 2027.\n\nThe enterprise agencies have rewritten their decks. The small-business operator running $30 to $150 a day got nothing.\n\nThis playbook is that fix. Eight parts, all tactical, all built for budgets between $500 and $5,000 per month.\n\nPart 1, The 2026 Google Ads Reality, in one paragraph plus the shifts that change what you ship.\n\nPart 2, Channel Selection Decision Tree. Search vs Performance Max vs Demand Gen vs LSA vs YouTube. By vertical, by budget tier, by conversion goal.\n\nPart 3, Account Architecture by Budget Tier. Exact campaign and ad-group splits for $500, $1K, $3K, and $5K a month. With keyword counts, ad counts, and structural rules.\n\nPart 4, Keyword Build Sheets. Seed lists for B2B SaaS, dentists, lawyers, home services, and local. Plus the negative-keyword starter pack that blocks junk traffic from day one.\n\nPart 5, Performance Max Asset Group Recipe. The 15-headline, 15-description, 15-image, 5-video minimum. Audience signals stacked. Brand exclusions. Final URL only for B2B.\n\nPart 6, Smart Bidding Decision Tree. By weekly conversion volume. When Manual CPC still wins. When tCPA is safe. When tROAS pays back. The 50/30 rule with worked examples.\n\nPart 7, LSA Tactical Guide. GBP completion checklist. Response time under 5 minutes. Dispute window math. Review velocity. The Google Verified migration after October 20, 2025. Reverse-engineering LSA rank when the account stalls.\n\nPart 8, Funnel Math + Compliance + Checklists + Failures. CAC budget formula, breakeven CPL by close rate, payback period for SaaS, LTV math for service businesses. HIPAA-safe stack. State bar fitness. Day 1, Day 7, Day 30 checklists. The 10 most common 2026 failures and the fix for each.\n\nWritten for solo founders, in-house marketers, and agency operators running Google Ads for SaaS, professional services, and local businesses in 2026.\n\nIncluded as a printable PDF and a duplicatable Notion reference.",
+  "emailSubject": "Your 2026 Google Ads Playbook is ready",
+  "githubUrl": null,
+  "notionUrl": "https://massiveimpact.notion.site/The-2026-Google-Ads-Playbook-34cfb27e663481bd86acc6a1bc9e7243",
+  "notionIcon": "🎯",
+  "isPublished": true,
+  "githubRepo": "google-ads-playbook"
+}
